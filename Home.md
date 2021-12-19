@@ -14,7 +14,19 @@ Currently, this is just an Android Studio project. If you want to run it, you ma
 
 You will not be able to use this application until you create an account. From the login screen, there is clickable text that brings you to the signup page. You can add the required information and submit, in which case your account will be stored (for now, locally on your phone). Once you're signed up, it will bring you back to the login screen and you can log in using the account you created.
 
-When you sign up, the application opens up a connection to the API, and creates (and for now, it can update) a User with your information.  
+When you sign up, the application opens up a connection to the API, and creates (and for now, it can update) a User with your information. You may have as many accounts as you'd like to be stored on the phone.  
 
 ## Logging In
+
+Once you've signed up, you can type in the credentials you just created, and it will log you in. If you've already logged into the app, it will save that state and log you in on the next time you start the application. You may swap accounts by logging out, and logging back into another.
+
+## Conversations
+
+This is the list of chats for a given user. It will list all of the channels that you're in, and you can click one to view the actual conversation. We also support viewing chat information and channel deletion. To perform this, swipe left on a channel item, which shows those options.
+
+### Deleting a Channel
+Deleting a channel will also delete the channel for any other user in the channel. This is only doable by someone with admin privileges, and users for now are simulated with this role.  
+
+### Channel Info
+Clicking on the information icon will of course show some information about the channel. This includes the channel name, the people in the channel, and it gives the option to leave the channel, or go back to the channel list.
 
