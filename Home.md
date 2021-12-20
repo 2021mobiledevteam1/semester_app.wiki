@@ -47,12 +47,23 @@ Deleting a channel will also delete the channel for any other user in the channe
 ### Channel Info
 Clicking on the information icon will of course show some information about the channel. This includes the channel name, the people in the channel, and it gives the option to leave the channel, or go back to the channel list. You may leave a channel if is a group chat, but you cannot leave a channel if it is only you and someone else.
 
+### Creating a Channel
+Clicking the 'plus' icon on the bottom right of the screen will allow you to create a new channel with a custom name, and you can then add people to that channel afterwards. 
+
+### Adding someone to a channel
+Holding down on a channel item will bring up a prompt to add a user to the given channel. You type in your friend's email, and it will add them to the channel if they're registered!
 
 ## Chat Screen
 
 This is the actual chat window. It will show the chat that was clicked on in the channel list. The chat has a lot of functionality! We support things like replies (in main chat thread and in new thread), mentions, message editing, and reactions! Along with that, we have attachment support and you are able to save those files to your device. The files will stay inside the chat for 2 weeks otherwise, and will expire after that. This takes place in the "ChannelActivity" activity.
 
+### Adding someone to the chat/channel
+You may also click the 'invite' button on this screen to add someone to the current chat. You type in your friend's email, and it will add them if they're registered!
+
 ## Friends
+
+Friends were something difficult to fully implement due to the way we had our app set up. Currently, we simulate friend requests, and store the friends linked with a given user on the local client. The friends list was unfortunately a lot more than expected because of this. We have an example page coded up in the app that shows what it would look like when fully implemented, and this would be something we'd take care of next after handling authentication and user storage on an application server. 
 
 ## Files
 
+We allow files to be sent and received, and the user can save those files onto their device. The files will stay in the chat server for two weeks before expiring, so if the user wants to save them before that, they can. We originally planned on the display for these files being more fleshed out, but due to time constraints and some code blockers, we didn't have it fully implemented. Android is thankfully powerful enough that it can assist in handling these, though, and it will suit most users' needs. 
