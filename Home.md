@@ -10,8 +10,6 @@ It can be noted that this is somewhat incomplete. We didn't have a server, so we
 
 Currently, this is just an Android Studio project. If you want to run it, you may clone the master branch to your machine, and open the folder created within Android Studio. At that point, you can build the application and run it on an AVD or your own device. 
 
-## Navigation
-
 ## Signing Up
 
 You will not be able to use this application until you create an account. From the login screen, there is clickable text that brings you to the signup page. You can add the required information and submit, in which case your account will be stored (for now, locally on your phone). Once you're signed up, it will bring you back to the login screen and you can log in using the account you created.
@@ -22,8 +20,22 @@ When you sign up, the application opens up a connection to the API, and creates 
 
 Once you've signed up, you can type in the credentials you just created, and it will log you in. If you've already logged into the app, it will save that state and log you in on the next time you start the application. You may swap accounts by logging out, and logging back into another.
 
-### Logging Out
-You can log out of the channel by choosing 'Log Out' in the fancy burger.
+## Navigation
+
+Once logged in, you have access to a navigation menu by clicking the fancy burger icon on the top-left of the screen. You have a few options that you can choose.
+
+### My Friends
+Clicking this option will bring you to a list of your friends, which you can then add to channels and chat with.
+
+### Add Friends
+This option will bring up a screen in which you can add new friends.
+
+### Conversations
+This option brings you to the Conversations screen, which lists the channels you are a member of.
+
+### Logout
+This option will log you out of the application and bring you back to the login page.
+
 
 ## Conversations
 
@@ -34,6 +46,7 @@ Deleting a channel will also delete the channel for any other user in the channe
 
 ### Channel Info
 Clicking on the information icon will of course show some information about the channel. This includes the channel name, the people in the channel, and it gives the option to leave the channel, or go back to the channel list. You may leave a channel if is a group chat, but you cannot leave a channel if it is only you and someone else.
+
 
 ## Chat Screen
 
