@@ -50,7 +50,7 @@ Clicking on the information icon will of course show some information about the 
 
 ## Chat Screen
 
-This is the actual chat window. It will show the chat that was clicked on in the channel list. The chat has a lot of functionality! We support things like replies (in main chat thread and in new thread), mentions, message editing, and reactions! Along with that, we have attachment support and you are able to save those files to your device. The files will stay inside the chat for 2 weeks otherwise, and will expire after that.
+This is the actual chat window. It will show the chat that was clicked on in the channel list. The chat has a lot of functionality! We support things like replies (in main chat thread and in new thread), mentions, message editing, and reactions! Along with that, we have attachment support and you are able to save those files to your device. The files will stay inside the chat for 2 weeks otherwise, and will expire after that. This takes place in the "ChannelActivity" activity.
 
 ## Friends
 
