@@ -1,6 +1,6 @@
 # SuperChat
 
-This is our final project for Mobile Dev. This chat app, created by Karen, Adler, and Andrew, has a simple and intuitive user experience that allows you to talk to your friends, save their contact information, set a friend as a 'best friend', and view and send files in a nice way. We support direct messages and group chats!
+This is our final project for Mobile Dev. This chat app, created by Karen, Adler, and Andrew, has a simple and intuitive user experience that allows you to talk to your friends, save their contact information, set a friend as a 'best friend', view and send files in a nice way, and more. We support direct messages and group chats!
 
 We implemented API from [getstream.io](https://getstream.io/chat/) to handle many of the chat features themselves, and we have multiple custom modules that add to this implementation.
 
